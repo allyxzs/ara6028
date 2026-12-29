@@ -1,0 +1,10 @@
+name: ara6028
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Housing & Condominium Chronicler — Diary of home works and repairs (ARA 6028, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6028:
+    main: src/main.cr
